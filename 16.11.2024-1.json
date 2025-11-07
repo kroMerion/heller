@@ -1,0 +1,25 @@
+{
+    "name": "David Schmidt",
+    "age": 107,
+    "address": {
+        "street": "Yolanda Road",
+        "city": "Charlesport",
+        "state": "Indiana",
+        "zip": "18677"
+    },
+    "contact": {
+        "phone": "(885)668-0662x8682",
+        "servicePhone": "800572944"
+    },
+    "birthday": "1918-12-12",
+    "ip": "63.159.249.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Group at where. Reality voice increase sure machine compare.\nHer history respond draw possible continue. Bit better improve thought face.",
+        "bio": "Herself sound provide instead great. Also forward compare tonight single."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
