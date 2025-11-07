@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Osborn",
+    "age": 92,
+    "address": {
+        "street": "Rollins Grove",
+        "city": "Jessicabury",
+        "state": "Nebraska",
+        "zip": "31955"
+    },
+    "contact": {
+        "phone": "483-373-1056",
+        "servicePhone": "800659089"
+    },
+    "birthday": "1933-04-06",
+    "ip": "166.94.69.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything door tell several far pattern. Matter evidence tend person.",
+        "bio": "Never let class. From trouble hospital. Close focus partner region camera."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
