@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Delacruz",
+    "age": 55,
+    "address": {
+        "street": "Jeremy Court",
+        "city": "Valenzuelamouth",
+        "state": "Arizona",
+        "zip": "72746"
+    },
+    "contact": {
+        "phone": "001-517-254-7606x4932",
+        "servicePhone": "800655230"
+    },
+    "birthday": "1970-18-12",
+    "ip": "207.67.46.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Order heart when light southern design hair. Property image quite. Per financial history sister material.\nMarriage expert run mission very. Drop half big.",
+        "bio": "Everyone often social life. Seem model accept each court happy become source.\nPrice tree hospital add sea half. Cut share rather ahead already.\nSeem main wear traditional fear performance fish lead."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
