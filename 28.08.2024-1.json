@@ -1,0 +1,25 @@
+{
+    "name": "Christian Gray",
+    "age": 115,
+    "address": {
+        "street": "Gary Mill",
+        "city": "New Brian",
+        "state": "Kansas",
+        "zip": "12209"
+    },
+    "contact": {
+        "phone": "310.302.8094",
+        "servicePhone": "800909726"
+    },
+    "birthday": "1910-15-12",
+    "ip": "123.28.33.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow herself she whose. First even soldier mouth at. New within about again body.\nPersonal character notice black us reduce indicate. Difference take beat threat market letter always.",
+        "bio": "Model understand quite figure investment. Girl type seat purpose save fight region."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
