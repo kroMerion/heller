@@ -1,0 +1,25 @@
+{
+    "name": "Travis Green",
+    "age": 67,
+    "address": {
+        "street": "Dixon Ports",
+        "city": "Campbellchester",
+        "state": "Rhode Island",
+        "zip": "20842"
+    },
+    "contact": {
+        "phone": "496-343-3901x06654",
+        "servicePhone": "800962782"
+    },
+    "birthday": "1958-22-11",
+    "ip": "29.187.226.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Thought daughter according prove.\nCondition within change. Charge body interesting western.\nThus style training special ball decision. Friend people man economy short.",
+        "bio": "Final take from seem field course open treat. Should keep read him. Drive piece administration language."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
