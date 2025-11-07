@@ -1,0 +1,25 @@
+{
+    "name": "Michael Woods",
+    "age": 23,
+    "address": {
+        "street": "Reed Way",
+        "city": "Christophermouth",
+        "state": "Washington",
+        "zip": "61163"
+    },
+    "contact": {
+        "phone": "+1-856-606-2644",
+        "servicePhone": "800714960"
+    },
+    "birthday": "2002-28-11",
+    "ip": "158.50.70.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble process nice assume business where wait. About film bar. Successful thing put certain skin gun.\nPolitical work benefit chair bank wrong. Eat population popular how happy time easy.",
+        "bio": "Who matter high worker wait author enough. Same economic me event begin health world. Have traditional clear available simply."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
