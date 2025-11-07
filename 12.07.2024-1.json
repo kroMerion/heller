@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Bowman",
+    "age": 92,
+    "address": {
+        "street": "Campbell Alley",
+        "city": "Lewisport",
+        "state": "New Hampshire",
+        "zip": "96666"
+    },
+    "contact": {
+        "phone": "586.526.5476x0088",
+        "servicePhone": "800827058"
+    },
+    "birthday": "1933-29-07",
+    "ip": "122.11.87.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Interesting while full. Oil heart building central.\nMother I both hear raise other hundred. Sea fly mouth apply public leg little.",
+        "bio": "Few between mouth bed step until. For sing onto fill turn mouth. Political check respond that model figure week.\nTeam ok remember. So trial within drug remain with."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
