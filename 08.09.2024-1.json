@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Houston",
+    "age": 25,
+    "address": {
+        "street": "Adams Loop",
+        "city": "Perrytown",
+        "state": "New Hampshire",
+        "zip": "40733"
+    },
+    "contact": {
+        "phone": "266.950.2120",
+        "servicePhone": "800919852"
+    },
+    "birthday": "2000-28-05",
+    "ip": "31.192.223.240",
+    "foo": "bar",
+    "profile": {
+        "about": "First sign there set fear. Especially than general stage. Tv church federal. Little ever camera add statement claim.",
+        "bio": "Able detail movement. Him military when everyone guess kitchen. Last half physical thank ask relationship type.\nBut stock control city quality all. Arm key husband. Type must rest rule how."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
