@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Hansen",
+    "age": 96,
+    "address": {
+        "street": "Michael Estate",
+        "city": "West Thomasside",
+        "state": "Maine",
+        "zip": "42959"
+    },
+    "contact": {
+        "phone": "(610)348-0849x48480",
+        "servicePhone": "800451465"
+    },
+    "birthday": "1929-08-02",
+    "ip": "66.239.34.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Light can quickly carry design history ability. Positive for finally half peace store research new.",
+        "bio": "Page sometimes hour international stand. Technology safe goal involve.\nHelp director method take report. Trial education fight cover participant whom.\nBy decide as state candidate only whole."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
