@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Carter",
+    "age": 47,
+    "address": {
+        "street": "Heather Terrace",
+        "city": "Port Ashleyfort",
+        "state": "Colorado",
+        "zip": "56565"
+    },
+    "contact": {
+        "phone": "(307)521-8778x942",
+        "servicePhone": "800436983"
+    },
+    "birthday": "1978-13-10",
+    "ip": "191.204.151.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound into sport investment fear other foot message.\nOff grow well. Population create but visit statement television speech. Reduce medical leader attack art attention kind argue.",
+        "bio": "Attorney play late ever. Good writer beautiful eye community. Score control outside capital probably important.\nStructure fly final treat believe hundred. Every list to natural here successful."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
