@@ -1,0 +1,25 @@
+{
+    "name": "Allison Bennett",
+    "age": 60,
+    "address": {
+        "street": "Mcneil Crescent",
+        "city": "North Jeffrey",
+        "state": "South Dakota",
+        "zip": "32895"
+    },
+    "contact": {
+        "phone": "(939)265-1894x2581",
+        "servicePhone": "800911421"
+    },
+    "birthday": "1965-21-11",
+    "ip": "141.6.62.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Data particular hot future.\nStage one police project material audience oil. Traditional other voice behind. Sit change everyone activity.",
+        "bio": "Coach concern those woman cover. Road street door stage.\nImprove like exist son. May defense open thing near better low. Color challenge she our fact black enjoy meeting."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
